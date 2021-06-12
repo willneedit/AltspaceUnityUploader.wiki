@@ -12,7 +12,7 @@ To install the uploader you have to follow these steps:
 
    ![](https://raw.githubusercontent.com/wiki/willneedit/AltspaceUnityUploader/Select-Package-Install.png)
 
- * Click on the "+" in the window that just opened up and select "Install from tarball"
+ * Click on the "+" in the window that just opened up and select "Add package from tarball"
 
    ![](https://raw.githubusercontent.com/wiki/willneedit/AltspaceUnityUploader/Select-Package-Install-Type.png)
 
@@ -22,6 +22,6 @@ To install the uploader you have to follow these steps:
 
 (*NOTE: Only works if you have git installed*)
 
- * Follow the steps as in "Install from tarball", then select "Install from git URL" instead.
+ * Follow the steps as in "Install from tarball", then select "Add package from git URL" instead.
  * In the textbox, copy and paste the following URL: https://github.com/willneedit/AltspaceUnityUploader.git
 
