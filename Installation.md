@@ -6,7 +6,8 @@ To install the uploader you have to follow these steps:
 
 ## Install from tarball
 
- * Download the .tgz file of this release (EDIT: Add link)
+ * Download the .tgz file of this release: https://github.com/willneedit/AltspaceUnityUploader/releases/download/v2.0.0/Altspace_Unity_Uploader-2.0.0.tgz or any later release
+
  * Open the Package manager in Unity by right-clicking on the "Packages" entry in "Assets" and select "View in package manager"
 
    ![](https://raw.githubusercontent.com/wiki/willneedit/AltspaceUnityUploader/Select-Package-Install.png)
@@ -22,5 +23,5 @@ To install the uploader you have to follow these steps:
 (*NOTE: Only works if you have git installed*)
 
  * Follow the steps as in "Install from tarball", then select "Install from git URL" instead.
- * In the textbox, copy and paste the following URL (EDIT: add link)
+ * In the textbox, copy and paste the following URL: https://github.com/willneedit/AltspaceUnityUploader.git
 
