@@ -2,7 +2,7 @@
 
 To install the uploader you have to follow these steps:
 
- * Make sure your project is updated to **Unity 2020.3.9f1** - It won't install on an older version.
+ * Make sure your project is updated to **Unity 2020.3.18f1** - It won't install on an older version.
 
 ## Install from tarball
 
