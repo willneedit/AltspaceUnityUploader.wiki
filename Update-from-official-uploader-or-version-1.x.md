@@ -2,7 +2,7 @@
 
 To update from an earlier version or to switch away from the official uploader, please do the following steps:
 
- * Update to **Unity 2020.3.9f1** (if you haven't done so)
+ * Update to **Unity 2020.3.18f1** (if you haven't done so)
 
    *After the update, it is likely you get some error messages in the console window because of an old uploader installed. We'll deal with them.*
 
